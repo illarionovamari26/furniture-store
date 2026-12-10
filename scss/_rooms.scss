@@ -1,0 +1,64 @@
+.rooms {
+  padding-top: 64px;
+
+  &__title {
+    margin-bottom: 32px;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 59px;
+    color: $color-black;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 412px 412px;
+    gap: 32px;
+  }
+
+  &__item {
+    grid-column: span 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 49px;
+    color: $color-white;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  &__item_big {
+    grid-column: span 3;
+  }
+
+  &__item_rest {
+    background-image: url("./img/rest.jpg");
+  }
+
+  &__item_work {
+    background-image: url("./img/work.jpg");
+  }
+
+  &__item_kitchen {
+    background-image: url("./img/kitchen.jpg");
+  }
+
+  &__item_kids {
+    background-image: url("./img/kids.jpg");
+  }
+
+  &__item_bath {
+    background-image: url("./img/bath.jpg");
+  }
+}
+.rooms__item {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}

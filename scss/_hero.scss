@@ -1,0 +1,59 @@
+.top {
+  min-height: 735px;
+  background-image: url("./img/top-bg.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: $color-white;
+
+  &__title {
+    margin-top: 64px;
+    margin-bottom: 16px;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 70px;
+    max-width: 792px;
+  }
+
+  &__text {
+    margin-bottom: 16px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  &__link {
+    font-size: 16px;
+    line-height: 24px;
+    color: $color-white;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+
+  &_catalog {
+    min-height: 400px;
+    background-image: url("./img/catalog-bg.jpg");
+  }
+
+  
+  &_cart {
+    min-height: 400px;
+    background-image: url("./img/cart-bg.jpg");
+  }
+
+  
+  &__title_catalog,
+  &__title_cart {
+    margin-top: 128px;
+  }
+}
+
+.top__link {
+  transition: opacity 1s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
