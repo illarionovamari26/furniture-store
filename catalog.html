@@ -13,7 +13,7 @@
 
   <section class="top top_catalog center">
     <header class="header">
-      <img class="header__logo" src="./img/logo.svg" alt="Логотип">
+<a class="header__logo-link" href="index.html"><img class="header__logo" src="./img/logo.svg" alt="Логотип"></a>
       <input class="header__search" type="text" placeholder="Поиск">
       <nav class="header__nav">
         <ul class="header__menu">
@@ -22,8 +22,7 @@
         </ul>
       </nav>
       <div class="header__mobile">
-        <button class="header__icon header__icon_menu" type="button" aria-label="Меню"></button>
-        <button class="header__icon header__icon_search" type="button" aria-label="Поиск"></button>
+        <button class="header__icon header__icon_search" type="button" aria-label="Поиск"></button><details class="header__menu-mob"><summary class="header__icon header__icon_menu" aria-label="Меню"></summary><nav class="header__menu-mob-list"><a class="header__menu-mob-link" href="index.html">Главная</a><a class="header__menu-mob-link" href="catalog.html">Каталог</a><a class="header__menu-mob-link" href="cart.html">Корзина</a></nav></details><a class="header__icon header__icon_cart" href="cart.html" aria-label="Корзина"></a>
       </div>
     </header>
 
